@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Aug 24, 2025 at 06:36 PM
+-- Generation Time: Aug 25, 2025 at 08:25 AM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -44,7 +44,8 @@ CREATE TABLE `cars` (
 
 INSERT INTO `cars` (`id`, `title`, `vin`, `price`, `status`, `description`, `created_at`, `updated_at`) VALUES
 (2, 'jsdfd', '1233', 2399474.00, 'Active', 'kkjdkjf', '2025-08-24 07:39:07', '2025-08-24 07:39:07'),
-(3, 'kjkdjf', '789', 65637727.00, 'Active', 'jjhsdkfkdsj', '2025-08-24 07:42:27', '2025-08-24 07:42:27');
+(3, 'kjkdjf', '789', 65637727.00, 'Active', 'jjhsdkfkdsj', '2025-08-24 07:42:27', '2025-08-24 07:42:27'),
+(4, 'kdjf', '123', 25164.00, 'Active', 'kdjfkdj', '2025-08-24 23:40:14', '2025-08-24 23:40:14');
 
 -- --------------------------------------------------------
 
@@ -66,15 +67,22 @@ CREATE TABLE `car_photos` (
 --
 
 INSERT INTO `car_photos` (`id`, `car_id`, `path`, `position`, `created_at`, `updated_at`) VALUES
-(6, 3, 'cars/3/MVQFZqEu86SThSQcG9S8Jt5HWyiSZeBRMvV6fIbl.jpg', 0, '2025-08-24 07:42:27', '2025-08-24 07:42:27'),
-(7, 3, 'cars/3/qQJlCinyBF1CKA0kPvViWhk2ZnTYkOrXa4HT7fxJ.jpg', 1, '2025-08-24 07:42:27', '2025-08-24 07:42:27'),
-(8, 3, 'cars/3/2OaXguuj0lrM81xSghDFUYcKA4G5yRyO7UkB0tua.jpg', 2, '2025-08-24 07:42:27', '2025-08-24 07:42:27'),
 (9, 2, 'cars/oVCcx1SQChHLsEBJ3kyDXwH4zB9hXa6vLdRhfNdh.jpg', 1, '2025-08-24 09:21:34', '2025-08-24 09:21:34'),
 (10, 2, 'cars/n3t1ZcuUFofozVYYZyKaphTX05kTgdPC8MkN2XLR.jpg', 2, '2025-08-24 09:21:34', '2025-08-24 09:21:34'),
 (11, 2, 'cars/3mxKABMKbkjLIvR13dR8mcHxywplAaFp4Bho9UZx.jpg', 3, '2025-08-24 09:21:34', '2025-08-24 09:21:34'),
 (12, 2, 'cars/mykoWxQPeiR8HCDnPpAlbzqZE3KrBIVKEOXEK7XT.jpg', 4, '2025-08-24 09:21:59', '2025-08-24 09:21:59'),
 (13, 2, 'cars/jJoPRJjtlhuFzSlArZyBDvVB0W9M6uck12WQVBpO.jpg', 5, '2025-08-24 09:21:59', '2025-08-24 09:21:59'),
-(14, 2, 'cars/RCTtS8srA7dAJunrDTlDwaPpPyR68F7qwQyba88v.jpg', 6, '2025-08-24 09:21:59', '2025-08-24 09:21:59');
+(14, 2, 'cars/RCTtS8srA7dAJunrDTlDwaPpPyR68F7qwQyba88v.jpg', 6, '2025-08-24 09:21:59', '2025-08-24 09:21:59'),
+(24, 4, 'cars/4/2LN8FZXsGOAlYd7LvHlZKGMlmWy14rIpcp7LGnHb.jpg', 9, '2025-08-24 23:40:14', '2025-08-24 23:40:14'),
+(28, 4, 'cars/XZ793xspK7jIzprYubzB23gTzsaqTUuzjweGtTo8.jpg', 2, '2025-08-24 23:51:08', '2025-08-24 23:51:08'),
+(29, 4, 'cars/33VKoPXzbeGeP2QvKs1bGdhGFQQYbmeNOstNIpM4.jpg', 3, '2025-08-24 23:51:08', '2025-08-24 23:51:08'),
+(30, 4, 'cars/8dNqeCyKLL1ohiwnKM2cpLKNl8D036T12ezYmTkI.jpg', 4, '2025-08-24 23:51:08', '2025-08-24 23:51:08'),
+(34, 4, 'cars/Mj7n9DUbnTs9cQJMo5VSDol33ua6wmCHKGzSZ9Sl.jpg', 5, '2025-08-24 23:51:40', '2025-08-24 23:51:40'),
+(35, 4, 'cars/a5azEcQkt5N3dkKNX3AeKwkkNuwjWv9Yn7qb8pvh.jpg', 6, '2025-08-24 23:51:40', '2025-08-24 23:51:40'),
+(36, 4, 'cars/eO5PyT8SXaXsK8jqwMlrbrXPwxw0u4EsTh39CVIP.jpg', 7, '2025-08-24 23:51:40', '2025-08-24 23:51:40'),
+(37, 4, 'cars/oZBg6UBhkGOgsBD07FC0mugAHqQA6iUp5AfdRhsh.jpg', 8, '2025-08-24 23:51:40', '2025-08-24 23:51:40'),
+(38, 3, 'cars/FzwYfKJuOI9bl4NAN6DcIwy03wWEozIdmLfypuDf.jpg', 4, '2025-08-25 00:18:56', '2025-08-25 00:18:56'),
+(41, 3, 'cars/EfWPuZf6YkDn2puLJWLIOeh38oC0VdyWxsVRqJsz.jpg', 7, '2025-08-25 00:18:56', '2025-08-25 00:18:56');
 
 -- --------------------------------------------------------
 
@@ -224,13 +232,13 @@ ALTER TABLE `users`
 -- AUTO_INCREMENT for table `cars`
 --
 ALTER TABLE `cars`
-  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
+  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;
 
 --
 -- AUTO_INCREMENT for table `car_photos`
 --
 ALTER TABLE `car_photos`
-  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=15;
+  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=45;
 
 --
 -- AUTO_INCREMENT for table `failed_jobs`

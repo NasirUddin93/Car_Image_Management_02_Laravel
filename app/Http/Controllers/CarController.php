@@ -30,26 +30,7 @@ class CarController extends Controller
     /**
      * Store a newly created resource in storage.
      */
-    // public function store(Request $request)
-    // {
-    //     $request->validate([
-    //         'make' => 'required|string|max:255',
-    //         'model' => 'required|string|max:255',
-    //         'year' => 'required|integer|min:1886|max:' . (date('Y') + 1),
-    //         'photos.*' => 'image|mimes:jpeg,png,jpg,gif,svg|max:2048',
-    //     ]);
 
-    //     $car = Car::create($request->only('make', 'model', 'year'));
-
-    //     if ($request->hasFile('photos')) {
-    //         foreach ($request->file('photos') as $photo) {
-    //             $path = $photo->store('public/car_photos');
-    //             $car->photos()->create(['file_path' => $path]);
-    //         }
-    //     }
-
-    //     return redirect()->route('cars.index')->with('success', 'Car created successfully.');
-    // }
 
     public function store(Request $request)
     {
@@ -166,6 +147,17 @@ class CarController extends Controller
      */
     public function destroy(string $id)
     {
-        //
+        $car = Car::findOrFail($id);
+
+        // Delete associated photos from storage and database
+        foreach ($car->photos as $photo) {
+            Storage::disk('public')->delete($photo->path);
+            $photo->delete();
+        }
+
+        // Delete the car
+        $car->delete();
+
+        return redirect()->route('cars.index')->with('success', 'Car deleted successfully.');
     }
 }

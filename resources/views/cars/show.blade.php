@@ -24,6 +24,7 @@
 </div>
 
 <div class="flex gap-2">
+    <a href="{{ route('cars.index') }}" class="px-4 py-2 bg-green-500 text-white rounded">All</a>
     <a href="{{ route('cars.edit', $car) }}" class="px-4 py-2 bg-yellow-500 text-white rounded">Edit</a>
     <form action="{{ route('cars.destroy', $car) }}" method="POST" onsubmit="return confirm('Are you sure?')">
         @csrf

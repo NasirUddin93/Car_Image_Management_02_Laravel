@@ -46,7 +46,7 @@
     </div>
 
     <!-- Existing Photos -->
-    <div>
+    {{-- <div>
         <label class="block font-medium">Existing Photos</label>
         <div class="flex flex-wrap gap-2 mt-2">
             @foreach($car->photos as $photo)
@@ -60,8 +60,23 @@
             @endforeach
         </div>
         <p class="text-sm text-gray-500 mt-1">Check images to delete</p>
-    </div>
+    </div> --}}
+    
+        <!-- Existing photos -->
+    <h2>Existing Photos</h2>
+    <div class="grid grid-cols-3 gap-4">
+        @foreach($car->photos as $photo)
+            <div class="relative">
+                <img src="{{ Storage::url($photo->path) }}" class="w-32 h-32 object-cover rounded border">
+                <label class="absolute top-1 right-1 bg-red-600 text-white px-2 rounded cursor-pointer">
+                    <input type="checkbox" name="delete_photos[]" value="{{ $photo->id }}">
+                    X
+                </label>
+            </div>
+        @endforeach
+    </div> 
 
+    
     <!-- Add New Photos -->
     <div>
         <label class="block font-medium">Add New Photos</label>
